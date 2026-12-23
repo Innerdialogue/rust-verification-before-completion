@@ -1,0 +1,8 @@
+[package]
+name = "feature_trap"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+strict_slug = []

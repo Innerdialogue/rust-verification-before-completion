@@ -1,0 +1,8 @@
+[package]
+name = "feature_clean"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+strict_slug = []
