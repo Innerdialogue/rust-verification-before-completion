@@ -1,5 +1,7 @@
 # rust-verification-before-completion
 
+[![CI](https://github.com/Innerdialogue/rust-verification-before-completion/actions/workflows/ci.yml/badge.svg)](https://github.com/Innerdialogue/rust-verification-before-completion/actions/workflows/ci.yml)
+
 A portable AI agent skill (`SKILL.md`) for refusing to call Rust work "fixed", "passing", "done", or "ready to merge" without **fresh verification evidence**. It matches every completion claim to the exact Cargo command that proves it, runs those gates after the final edit, checks common Rust false-green traps (skipped doctests, unchecked targets, untested feature flags, rustdoc warnings), asks for red-green proof when a bug fix is claimed to have a regression test, and reports every applicable gate as `Passed`, `Failed`, or `Not run`.
 
 ## When to use this skill

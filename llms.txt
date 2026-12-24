@@ -1,0 +1,26 @@
+# rust-verification-before-completion
+
+> Portable AI agent skill for refusing to call Rust work fixed, passing, or done without fresh verification evidence, mapping each completion claim to the Cargo command that proves it and reporting every gate as Passed, Failed, or Not run.
+
+Repository: https://github.com/Innerdialogue/rust-verification-before-completion
+
+All links below are relative to the repository root, so this index works offline, in forks, and on GitHub.
+
+## Primary Skill
+
+- [SKILL.md](SKILL.md): Core workflow: match claims to Cargo gates, run gates fresh after the last edit, check false-green traps and red-green proof, and deliver an honest evidence report.
+
+## References
+
+- [cargo-gate-matrix.md](references/cargo-gate-matrix.md): Core, feature/workspace, and optional release Cargo gates with claim-to-command mapping.
+- [rust-false-green-traps.md](references/rust-false-green-traps.md): Common Rust false-green failure modes and the exact commands that expose them.
+- [red-green-checklist.md](references/red-green-checklist.md): Red-green verification procedure for bug-fix regression tests.
+
+## Verification & Metadata
+
+- [README.md](README.md): Usage, install steps, prerequisites, fixture commands, CI, tested hosts, attribution, and licence.
+- [fixtures/verify.sh](fixtures/verify.sh): Verification runner for the trap/clean fixture crates, including expected-fail checks, Clippy, and rustfmt checks.
+- [fixtures/README.md](fixtures/README.md): Individual fixture crates and the scenario each one illustrates.
+- [.github/workflows/ci.yml](.github/workflows/ci.yml): Read-only CI (`contents: read`) validating `SKILL.md` frontmatter and running `fixtures/verify.sh`.
+- [AGENTS.md](AGENTS.md): Instructions for coding agents editing this repository.
+- [LICENSE](LICENSE): MIT licence.
